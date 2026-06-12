@@ -18,7 +18,10 @@ Here, we list some resources that might be helpful for you in your educational a
 
 ## Resources for UCD Students
 
-Work in progress; check back here soon!
+* [UCD Access and Lifelong Learning](https://www.ucd.ie/all/supportswhilestudying/disabilitysupport/): For information about disability accommodations available at UCD. PhD researchers may also find this document from [Graduate Studies](https://www.ucd.ie/graduatestudies/researchstudenthub/servicesandsupportsforresearchstudents/managinggraduatestudywithadisability/) to be helpful.
+* [UCD Student Counselling Service](https://www.ucd.ie/studentcounselling/): For short-term (typically between 4 and 6 sessions) mental health support on campus. Their FAQs are [here](https://www.ucd.ie/studentcounselling/faqs/).
+* [Mental Health Resources](https://www.ucd.ie/studentcounselling/contact/additionalsupportoptions/): These include links to resources and sources of support both within and outside the university, including specialist resources for eating disorders and survivors of sexual violence. LGBTQIA+ specific resource are available [here](https://www.ucd.ie/equality/support/lgbtisupports/). If you need immediate help, call 116 123 (Samaritans), text HELLO to 50808 (Text About It (Spunout)), 999 or 112 (medical emergency).
+* [Research Student Hub](https://www.ucd.ie/graduatestudies/researchstudenthub/): Contains a wide variety of useful resources for PhD students within the group, including research student handbook and information about the viva voce.
 
 ## Resources for CMU Students
 
@@ -39,6 +42,10 @@ Work in progress; check back here soon!
 * [Accommodations for Faculty and Staff Members](https://www.cmu.edu/hr/work-life/accommodations/index.html): For staff disability accommodations.
 * [Postdoctoral Funding Opportunities](https://research.jhu.edu/rdt/funding-opportunities/postdoctoral/): Johns Hopkins University regularly puts together a list of fellowships for postdocs. Many are focused on biomedical research, but it's worth looking at!
 * [Chemjobber](https://chemjobber.blogspot.com/): Chemjobber is dedicated to helping chemists find jobs and to understanding the chemical job market. His chemistry faculty job spreadsheet is particularly useful if you're looking for jobs in academia!
+
+## Resources for UCD Staff
+[Reasonable accomodations for Staff](https://www.ucd.ie/equality/support/disability/reasonableaccommodation/): For staff disability accommodations.
+[Professional Development for Postdoctoral Research Fellows](https://www.ucd.ie/teaching/professionaldevelopment/post-doctoralresearchfellows/): The university provides a wide range of personal development opportunities for postdoctoral research fellows including a seminar series on university teaching and learning practice. 
 
 ## Resources for Interested Students
 
